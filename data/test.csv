@@ -1,0 +1,8 @@
+AppID,LastName,FirstName,ScholarshipID,SubmittedDate,Status
+A-1001,Garcia,Maria,S-200,09/02/2026,Pending
+A-1002,Nguyen,Tran,S-200,09/05/2026,Awarded
+A-1003,Smith,John,S-201,09/10/2026,Pending
+A-1004,Patel,Priya,S-201,09/12/2026,Rejected
+A-1005,Brown,Alex,S-202,09/15/2026,Pending
+A-1006,Lee,Jordan,S-202,09/20/2026,Awarded
+A-1007,Johnson,Taylor,S-203,09/25/2026,Pending

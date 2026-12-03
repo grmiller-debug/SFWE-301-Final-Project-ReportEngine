@@ -1,0 +1,6 @@
+# Maven build output (rebuild with mvn compile)
+target/
+
+# IntelliJ settings
+.idea/
+*.iml
